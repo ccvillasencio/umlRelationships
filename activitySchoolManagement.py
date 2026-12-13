@@ -1,12 +1,8 @@
-class GuidanceCounselor(Person):
-    def assist_students(self):
-        print(f"{self.name} is assisting students")
+student1 = Student("Lina", 20)
+teacher1 = Teacher("Mona", 30)
+principal1 = Principal("Mr. X", 55)
 
-    def role(self):
-        print(f"{self.name} is a guidance counselor")
+people = [student1, teacher1, principal1]
 
-counselor1 = GuidanceCounselor("Ms. Cruz", 35)
-print(f"Name: {counselor1.name}")
-print(f"Age: {counselor1.get_age()}")
-counselor1.assist_students()
-counselor1.role()
+for person in people:
+    person.role()
