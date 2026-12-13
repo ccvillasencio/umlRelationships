@@ -1,15 +1,8 @@
-class Person:
-  def __init__(self, name, age):
-    self.name = name
-    self.age = age
+class Teacher(Person):
+    def teach(self):
+        print(f"{self.name} is teaching")
 
-  def display_info(self):
-    print(f"Name: {self.name}")
-    print(f"Age:{self.age}")
-
-
-# Instantiate the object person1
-person1 = Person("Lina", 20)
-
-# Display the information
-person1.display_info()
+teacher1 = Teacher("Mona", 30)
+print(f"Name: {teacher1.name}")
+print(f"Age: {teacher1.get_age()} (note this age is privately accessed)")
+teacher1.teach()
