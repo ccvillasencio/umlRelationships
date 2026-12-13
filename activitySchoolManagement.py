@@ -1,12 +1,12 @@
-class Principal(Person):
-    def manage_school(self):
-        print(f"{self.name} is managing the school")
+class GuidanceCounselor(Person):
+    def assist_students(self):
+        print(f"{self.name} is assisting students")
 
     def role(self):
-        print(f"{self.name} is the principal")
+        print(f"{self.name} is a guidance counselor")
 
-principal1 = Principal("Mr. X", 55)
-print(f"Name: {principal1.name}")
-print(f"Age: {principal1.get_age()}")
-principal1.manage_school()
-principal1.role()
+counselor1 = GuidanceCounselor("Ms. Cruz", 35)
+print(f"Name: {counselor1.name}")
+print(f"Age: {counselor1.get_age()}")
+counselor1.assist_students()
+counselor1.role()
