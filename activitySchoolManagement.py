@@ -1,13 +1,9 @@
-class Student(Person):
-    def study(self):
-        print(f"{self.name} is studying")
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
 
-    def role(self):
-        print(f"{self.name} is a student")
-
-class Teacher(Person):
-    def teach(self):
-        print(f"{self.name} is teaching")
-
-    def role(self):
-        print(f"{self.name} is a teacher")
+# Create object and display info
+person1 = Person("Lina", 20)
+print(f"Name: {person1.name}")
+print(f"Age:{person1.age}")
