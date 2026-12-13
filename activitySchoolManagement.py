@@ -1,14 +1,16 @@
 class Person:
     def __init__(self, name, age):
         self.name = name
-        self.__age = age  # Private attribute
+        self.__age = age
 
     def get_age(self):
         return self.__age
 
-    # Reflection: Why is it better to access __age through get_age()?
-    # Answer: It protects the age data from being accidentally changed or corrupted directly from outside the class.
+class Student(Person):
+    def study(self):
+        print(f"{self.name} is studying")
 
-person1 = Person("Lina", 20)
-print(f"Name: {person1.name}")
-print(f"Age: {person1.get_age()} (note this age is privately accessed)")
+student1 = Student("Lina", 20)
+print(f"Name: {student1.name}")
+print(f"Age: {student1.get_age()} (note this age is privately accessed)")
+student1.study()
