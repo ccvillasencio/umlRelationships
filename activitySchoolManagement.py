@@ -1,8 +1,5 @@
-student1 = Student("Lina", 20)
-teacher1 = Teacher("Mona", 30)
-principal1 = Principal("Mr. X", 55)
-
-people = [student1, teacher1, principal1]
-
-for person in people:
-    person.role()
+# 1. Encapsulation: Making __age private prevents code outside the class from directly changing or corrupting it; it can only be read safely via get_age().
+# 2. Inheritance: Student(Person) automatically gets the __init__ constructor, name attribute, and get_age() method from Person without rewriting the code.
+# 3. Polymorphism: Each subclass overrides the role() method with its own custom print statement, so calling person.role() triggers the specific version belonging to that object's class.
+# 4. Abstraction: Person represents a general concept rather than a specific job in the school, so making it abstract ensures nobody creates a generic Person without a defined role().
+# 5. Working Together: Person sets the abstract blueprint and protects shared data (__age), child classes inherit those traits to avoid repetition, and polymorphism lets you loop through all different staff/students using one uniform role() command.
