@@ -1,15 +1,12 @@
-from abc import ABC, abstractmethod
+class Principal(Person):
+    def manage_school(self):
+        print(f"{self.name} is managing the school")
 
-class Person(ABC):
-    def __init__(self, name, age):
-        self.name = name
-        self.__age = age
-
-    def get_age(self):
-        return self.__age
-
-    @abstractmethod
     def role(self):
-        pass
+        print(f"{self.name} is the principal")
 
-# Note: Running `p = Person("Lina", 20)` will now give a TypeError because Person is abstract!
+principal1 = Principal("Mr. X", 55)
+print(f"Name: {principal1.name}")
+print(f"Age: {principal1.get_age()}")
+principal1.manage_school()
+principal1.role()
